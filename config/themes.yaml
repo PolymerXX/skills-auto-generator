@@ -1,0 +1,97 @@
+# Skills Auto-Generator Theme Library
+
+# Life Guidance
+life_guidance:
+  - name: "面部美学指导"
+    keywords: ["beauty", "face", "aesthetics", "skincare"]
+    description: "Help users improve their facial aesthetics and skincare routines"
+
+  - name: "健身计划指导"
+    keywords: ["fitness", "workout", "exercise", "gym"]
+    description: "Create personalized fitness plans and workout routines"
+
+  - name: "饮食规划指导"
+    keywords: ["diet", "nutrition", "meal planning", "food"]
+    description: "Design healthy meal plans and nutrition guidance"
+
+  - name: "睡眠优化指导"
+    keywords: ["sleep", "rest", "insomnia", "circadian"]
+    description: "Improve sleep quality and establish healthy sleep habits"
+
+  - name: "冥想练习指导"
+    keywords: ["meditation", "mindfulness", "relaxation", "stress"]
+    description: "Guide users through meditation and mindfulness practices"
+
+# Professional Skills
+professional:
+  - name: "投资理财指导"
+    keywords: ["investment", "finance", "stocks", "portfolio"]
+    description: "Provide investment advice and financial planning guidance"
+
+  - name: "职业规划指导"
+    keywords: ["career", "job", "professional development"]
+    description: "Help users plan their career path and professional growth"
+
+  - name: "学习方法指导"
+    keywords: ["learning", "study", "education", "memory"]
+    description: "Teach effective learning techniques and study methods"
+
+  - name: "时间管理指导"
+    keywords: ["time management", "productivity", "scheduling"]
+    description: "Help users manage time effectively and boost productivity"
+
+# Entertainment
+entertainment:
+  - name: "算命占卜指导"
+    keywords: ["fortune telling", "divination", "destiny"]
+    description: "Provide fortune telling and destiny guidance"
+
+  - name: "星座运势指导"
+    keywords: ["horoscope", "zodiac", "astrology"]
+    description: "Generate horoscope readings and astrological insights"
+
+  - name: "塔罗牌解读"
+    keywords: ["tarot", "cards", "reading", "divination"]
+    description: "Interpret tarot cards and provide readings"
+
+  - name: "游戏攻略生成"
+    keywords: ["game", "strategy", "walkthrough", "guide"]
+    description: "Create game guides and strategies"
+
+# Creative
+creative:
+  - name: "小说写作指导"
+    keywords: ["novel", "fiction", "writing", "story"]
+    description: "Guide users in writing novels and fiction"
+
+  - name: "诗歌创作指导"
+    keywords: ["poetry", "poem", "verse", "creative writing"]
+    description: "Help users create poetry and poetic works"
+
+  - name: "音乐创作指导"
+    keywords: ["music", "composition", "songwriting"]
+    description: "Assist with music composition and songwriting"
+
+  - name: "绘画技法指导"
+    keywords: ["painting", "art", "drawing", "illustration"]
+    description: "Teach painting techniques and artistic skills"
+
+# Technical
+technical:
+  - name: "API 开发指导"
+    keywords: ["API", "REST", "development", "backend"]
+    description: "Guide API design and development best practices"
+
+  - name: "数据分析指导"
+    keywords: ["data analysis", "analytics", "statistics"]
+    description: "Help with data analysis and statistical methods"
+
+  - name: "机器学习入门"
+    keywords: ["machine learning", "AI", "ML", "deep learning"]
+    description: "Introduce machine learning concepts and practices"
+
+# Queue of themes to process
+pending_themes: []
+
+# Completed themes
+completed_themes: []

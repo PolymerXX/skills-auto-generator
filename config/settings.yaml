@@ -1,0 +1,51 @@
+# Skills Auto-Generator Settings
+
+# LLM Configuration
+llm:
+  provider: "openrouter"
+  base_url: "https://openrouter.ai/api/v1"
+  default_model: "anthropic/claude-3.5-sonnet"
+  fast_model: "anthropic/claude-3-haiku-20240307"
+
+# Idea Generation Settings
+idea_generation:
+  max_iterations: 3
+  target_idea_count: 10
+  min_quality_score: 7.0
+
+# Review Settings
+review:
+  mode: "auto"  # auto | manual | hybrid
+
+  auto_publish:
+    enabled: true
+    min_quality_score: 7.5
+
+  manual_review:
+    enabled: false
+    notify: "console"  # email | slack | console
+    timeout_hours: 24
+
+  hybrid:
+    auto_if_score_above: 8.5
+    manual_if_score_below: 8.5
+
+# Output Paths
+paths:
+  skill_creator: "Z:/AgentCC/skills/skills/skill-creator"
+  output: "Z:/AgentCC/skills/my-skills"
+  packages: "Z:/AgentCC/skills"
+
+# GitHub Settings
+github:
+  repo_path: "Z:/AgentCC/skills/my-skills"
+  remote: "origin"
+  branch: "main"
+  auto_push: true
+
+# Scheduler Settings (for scheduled mode)
+scheduler:
+  enabled: false
+  cron: "0 2 * * *"  # 2 AM daily
+  themes_per_run: 2
+  skills_per_theme: 2
